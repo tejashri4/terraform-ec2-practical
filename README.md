@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/22200474-912f-4cb8-8ed0-796a4c1846f7" />
 
 
 # Create AWS EC2 Instance Using Terraform
